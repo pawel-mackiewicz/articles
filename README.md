@@ -1,4 +1,4 @@
-# Artykuły Pawła Mackiewicza
+# Moje Artykuły
 
 Piszę o projektach, technologii i współpracy z ludźmi. Opisuję doświadczenia z pracy z klientami, decyzje, które podejmuję, i wnioski, które wyciągam po drodze.
 
