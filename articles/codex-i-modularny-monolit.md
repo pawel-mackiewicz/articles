@@ -1,5 +1,7 @@
 # Jak Codex spojrzał na architekturę z lotu ptaka
 
+[Paweł Mackiewicz](https://www.linkedin.com/in/pawel-mackiewicz/)
+
 ![Człowiek i agent oglądają z góry miniaturowy model aplikacji z czterema wydzielonymi modułami.](../assets/codex-modular-monolith/hero-birds-eye.png)
 
 Na co dzień pracuję nad agentem, który ma zarządzać obsługą klientów i wizyt w salonie masażu. CRM już działa, a od kilku tygodni dokładamy do niego warstwę agentową. Ostatnio pracowałem nad kolejnym krokiem w stronę samodzielności agenta: workerem, który miał uruchamiać jego pętlę, żeby odpowiadać na wiadomości klientów i prowadzić proces umawiania wizyt.
@@ -22,7 +24,7 @@ W takich momentach zwykle myślę, że trzeba przyjrzeć się abstrakcjom. Kiedy
 
 Moja pierwsza myśl była dosyć wygodna: to świetny przykład tego, dlaczego człowiek nadal jest potrzebny w pracy z agentem. Patrzę na codebase z lotu ptaka, widzę, że zaczynamy go niepotrzebnie komplikować, i potrafię zaproponować większą zmianę.
 
-W poprzednim tekście pisałem o instynkcie, który podpowiadał mi, że kolejne pomysły na testowanie agenta robią się zbyt skomplikowane. Tutaj miałem podobne poczucie. Tyle że tym razem miałem już w głowie kierunek refaktoru.
+W [poprzednim tekście](testowanie-agenta-recepcjonisty.md) pisałem o instynkcie, który podpowiadał mi, że kolejne pomysły na testowanie agenta robią się zbyt skomplikowane. Tutaj miałem podobne poczucie. Tyle że tym razem miałem już w głowie kierunek refaktoru.
 
 Zanim jednak uznałem to za dowód na wyjątkową rolę człowieka, chciałem sprawdzić, czy Codex potrafi zauważyć ten sam problem.
 
@@ -66,3 +68,5 @@ Coraz bardziej przekonuje mnie więc podejście, żeby szukać kolejnych fragmen
 Chyba warto sprawdzać, jak sprawić, żeby nasz ręczny udział był coraz mniejszy, a proces coraz bardziej samodzielny.
 
 Jeżeli nie my to zrobimy, zrobi to ktoś inny (:
+
+[Wszystkie artykuły](../README.md)
