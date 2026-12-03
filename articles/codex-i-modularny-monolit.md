@@ -1,5 +1,7 @@
 # Jak Codex spojrzał na architekturę z lotu ptaka
 
+![Człowiek i agent oglądają z góry miniaturowy model aplikacji z czterema wydzielonymi modułami.](../assets/codex-modular-monolith/hero-birds-eye.png)
+
 Na co dzień pracuję nad agentem, który ma zarządzać obsługą klientów i wizyt w salonie masażu. CRM już działa, a od kilku tygodni dokładamy do niego warstwę agentową. Ostatnio pracowałem nad kolejnym krokiem w stronę samodzielności agenta: workerem, który miał uruchamiać jego pętlę, żeby odpowiadać na wiadomości klientów i prowadzić proces umawiania wizyt.
 
 Z Codexem dyskutowaliśmy, czy taki worker powinien działać jako osobny proces, czy być częścią obecnej aplikacji. I przy tej okazji zacząłem patrzeć szerzej na to, jak mamy poukładany kod.
@@ -50,6 +52,8 @@ To był ten sam rodzaj problemu, który miałem w głowie.
 Po kilku poprawkach z mojej strony mieliśmy plan. Najpierw ustalić granice, właścicieli odpowiedzialności i dozwolone zależności. Potem rozplątać to, co jest ze sobą pomieszane, i stopniowo wydzielać moduły. Sam refaktor jest jeszcze przed nami.
 
 Na koniec poprosiłem Codexa, żeby z wypracowanego podejścia zrobił skilla. Teraz mogę go wywołać przy kolejnej takiej sytuacji. Jeszcze nie wiem, w którym miejscu workflow powinien uruchamiać się regularnie, więc póki co wołam go z palca.
+
+![Agent przygotowuje wielorazową kartę przeglądu architektury obok modelu aplikacji.](../assets/codex-modular-monolith/review-to-skill.png)
 
 ## Co z tym spojrzeniem z lotu ptaka
 
