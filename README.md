@@ -1,10 +1,8 @@
-# O architekturze i pracy z agentami AI
+# Artykuły Pawła Mackiewicza
 
-Piszę o tworzeniu aplikacji, ich architekturze i codziennej pracy z agentami AI. Na przykładach z własnych projektów opisuję, co chcieliśmy osiągnąć, gdzie pomysł zaczął się komplikować i jak zmienialiśmy podejście.
+Piszę o projektach, technologii i współpracy z ludźmi. Opisuję doświadczenia z pracy z klientami, decyzje, które podejmuję, i wnioski, które wyciągam po drodze.
 
 [Paweł Mackiewicz · LinkedIn](https://www.linkedin.com/in/pawel-mackiewicz/)
-
-![Człowiek i agent oglądają miniaturowy model aplikacji z wyraźnie wydzielonymi modułami.](assets/codex-modular-monolith/hero-birds-eye.png)
 
 ## Artykuły
 
@@ -18,4 +16,4 @@ Od SMS-ów z numeru testowego do osobnej instancji aplikacji. Jak przygotowaliś
 
 ## Materiały
 
-Pełne teksty są w katalogu [articles](articles/). Katalog [assets](assets/) zawiera ilustracje oraz prompty użyte do ich wygenerowania. Ilustracje powstały z pomocą AI.
+Pełne teksty są w katalogu [articles](articles/), a ilustracje i dodatkowe materiały w [assets](assets/). Przy grafikach wygenerowanych z pomocą AI zapisuję również użyte prompty.
